@@ -17,6 +17,21 @@ updateProgress();
 window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress);
 
+const openCaseFromHash = () => {
+  const id = window.location.hash.slice(1);
+  if (!['landing-detail', 'fire-detail', 'rag-detail'].includes(id)) return;
+  const section = document.getElementById(id);
+  if (section) section.open = true;
+};
+window.addEventListener('hashchange', openCaseFromHash);
+document.querySelectorAll('a[href="#landing-detail"], a[href="#fire-detail"], a[href="#rag-detail"]').forEach(link => {
+  link.addEventListener('click', () => {
+    const section = document.querySelector(link.getAttribute('href'));
+    if (section) section.open = true;
+  });
+});
+openCaseFromHash();
+
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const revealItems = document.querySelectorAll('.project-card, .timeline-row, .research-topics article, .library-card');
   const observer = new IntersectionObserver(entries => {

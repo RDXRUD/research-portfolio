@@ -1,10 +1,10 @@
 # Project guide and evidence notes
 
-This guide explains the 14 projects in the portfolio library. It is a curated view of substantial or inspectable work, not a claim that every repository is research output. Descriptions were checked against repository code and documentation on 10 December 2026. Source links lead to the candidate's public GitHub repositories. A missing metric means no reproducible public metric was established during this review.
+This guide explains the 14 projects on the single-page portfolio: three featured technical cases and 11 more projects in the filterable library. It is a curated view of substantial or inspectable work, not a claim that every repository is research output. Descriptions were checked against repository code and documentation on 10 December 2026. Source links lead to the candidate's public GitHub repositories. A missing metric means no reproducible public metric was established during this review.
 
 | Project | What the source supports | Source / limitation |
 | --- | --- | --- |
-| Autonomous landing-zone detection | Landing-region perception prototype in the candidate's CV and aerospace materials, alongside Raspberry Pi/STM32 flight-data work. | [Case study](projects/autonomous-landing.html). No public end-to-end source, split, model artifact, or flight validation found; 92.6% is unverified. |
+| Autonomous landing-zone detection | Landing-region perception prototype in the candidate's CV and aerospace materials, alongside Raspberry Pi/STM32 flight-data work. | [Technical notes](index.html#landing-detail). No public end-to-end source, split, model artifact, or flight validation found; 92.6% is unverified. |
 | Forest fire detection | YOLOv8 training, YOLOv10 inference, classifier experiments, dataset config, and training histories. | [Repository](https://github.com/RDXRUD/Forest-Fire-Detection). Reported metrics need run/split mapping. |
 | Structural crack detection | Thesis report, poster, fine-tuning notebooks, result files, and a hosted model link. | [Repository](https://github.com/RDXRUD/SHM-Crack-Detection). No result is quoted without reconciling artifacts. |
 | Tumor classification | A multimodel training directory. | [Repository](https://github.com/RDXRUD/Tumor-Classification). README lacks dataset and evaluation detail. |
@@ -27,15 +27,8 @@ The landing-zone and forest-fire work are closest to perception for autonomous s
 
 Small course exercises, forks, and repositories without a clear candidate contribution are linked through the GitHub profile rather than turned into portfolio cards. Local solar-cell and document-processing work remains private and is not uploaded here. Repository READMEs can be expanded later after the candidate confirms ownership, datasets, evaluation setup, and contribution for each project.
 
-## Artwork provenance
+## Visual provenance
 
-Six original thumbnails were generated with the built-in image generation tool and optimized to JPEG for this site. Prompts asked for restrained editorial **concept artwork**, with no text, fake metrics, or screenshots:
+The single-page portfolio uses source assets where they represent the project: the AQUARIUS aircraft image from the earlier portfolio, fire imagery from `Forest-Fire-Detection`, a model comparison chart from `SHM-Crack-Detection`, the assistant flow from the `Pi_LLM` README, a score-variation plot from `Travelling-Salesman-Simulation`, and a screenshot rendered from the `Balaji-Surgicals` repository website. Each is labeled as a project or repository asset.
 
-- `landing-concept.jpg`: aircraft above a candidate landing region.
-- `vision-concept.jpg`: forest canopy, smoke, and a detection-frame motif.
-- `systems-concept.jpg`: paper documents and an information-flow motif.
-- `embedded-concept.jpg`: motion-sensing glove and circuitry.
-- `optimization-concept.jpg`: abstract route graph and iterative path motif.
-- `software-concept.jpg`: laptop interface blocks and system-flow sheet.
-
-Each gallery card labels this artwork as illustrative. The images do not depict measured model predictions, actual devices, or product interfaces.
+For projects without a suitable public image, small SVG diagrams were drawn from inspected source code: RAG-HEALTH, tumor classification, RAG-Collab, Data Analyser, LLM-CLI, gloveMouse, ResumeRover, and CSPS. They are labeled **code-derived diagrams**, not screenshots or experimental results. Earlier generated concept artwork is retained in the working folder for reversibility but is not included in the published build.
