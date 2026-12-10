@@ -6,7 +6,7 @@ A static portfolio for an M.Sc. Data Science student at FAU Erlangen-Nürnberg. 
 
 ## Explore
 
-- [Single-page portfolio](index.html): profile, education, experience, research interests, three expandable technical cases, and 11 more projects in a filterable library.
+- [Single-page portfolio](index.html): profile, education, grouped SmartStream workstreams with architecture sketches, research interests, three expandable technical cases, and 11 more projects in a filterable library.
 - [Project evidence guide](PROJECTS.md): implementation notes, source repositories, and claims that need further verification.
 - [Research resume](resume/research/Rudraksh_Agarwal_Research_Resume.pdf): PDF download. The editable HTML and DOCX sources are in the same folder in the working checkout.
 
