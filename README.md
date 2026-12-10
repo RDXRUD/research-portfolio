@@ -2,6 +2,8 @@
 
 A static portfolio for an M.Sc. Data Science student at FAU Erlangen-Nürnberg. It presents computer vision, autonomous-systems, embedded, AI, and software projects with explicit evidence limits. The site is built with HTML, CSS, and small vanilla JavaScript; no framework or backend is required.
 
+**Live site:** https://rdxrud.github.io/research-portfolio/
+
 ## Explore
 
 - [Homepage](index.html): profile, education, experience, research interests, and three featured projects.
@@ -26,7 +28,7 @@ Open `http://127.0.0.1:8765/`. The site works without a build step.
 
 Run `./build-site.sh site-dist-next` with a new output directory. The script refuses an existing path and copies only public pages, required assets, and the new resume PDF. It excludes original resumes, audit files, old video assets, and unrelated local documents. Preview the output with `python3 -m http.server 8765 --directory site-dist-next`.
 
-Do not deploy the repository root: the local checkout contains original resumes and audit material. Publishing the website itself requires a separate deployment decision. The current `rskies.com` site belongs to a different studio presentation; this repository does not change that domain.
+Do not deploy the original working checkout root: it contains original resumes and audit material. The curated `RDXRUD/research-portfolio` repository is published through GitHub Pages. The current `rskies.com` site belongs to a different studio presentation; this deployment does not change that domain.
 
 ## Editing
 
