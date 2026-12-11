@@ -23,6 +23,9 @@ const dialogNotes = dialog?.querySelector('#dialog-notes');
 const dialogDetail = dialog?.querySelector('#dialog-detail');
 const dialogStack = dialog?.querySelector('#dialog-stack');
 const dialogLink = dialog?.querySelector('#dialog-link');
+const dialogVideo = dialog?.querySelector('#dialog-video');
+const dialogVideoFrame = dialog?.querySelector('#dialog-video-frame');
+const dialogVideoLink = dialog?.querySelector('#dialog-video-link');
 const featuredNotes = document.querySelector('.featured-notes');
 const featuredCases = new Map(Array.from(featuredNotes?.querySelectorAll('.inline-case') || [], section => [section.id, section]));
 
@@ -37,6 +40,7 @@ const openFeaturedCase = id => {
   dialogDetail.hidden = true;
   dialogStack.hidden = true;
   dialogLink.hidden = true;
+  if (dialogVideo) dialogVideo.hidden = true;
   dialog.classList.add('case-dialog');
   if (dialog.open) dialog.close();
   dialog.showModal();
@@ -57,6 +61,11 @@ openCaseFromHash();
 
 dialog?.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
 dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+dialog?.addEventListener('close', () => {
+  if (dialog.open) return;
+  if (dialogVideoFrame) dialogVideoFrame.removeAttribute('src');
+  dialogNotes?.querySelectorAll('iframe').forEach(frame => frame.removeAttribute('src'));
+});
 
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const revealItems = document.querySelectorAll('.project-card, .timeline-row, .research-topics article, .library-card');
@@ -118,6 +127,18 @@ if (cards.length) {
     dialogLink.hidden = false;
     dialogLink.textContent = card.dataset.linkLabel;
     dialogLink.href = card.dataset.link;
+    if (dialogVideo && dialogVideoFrame && dialogVideoLink) {
+      const video = card.dataset.video;
+      dialogVideo.hidden = !video;
+      if (video) {
+        const match = video.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+        dialogVideoFrame.src = match ? `https://drive.google.com/file/d/${match[1]}/preview` : video;
+        dialogVideoFrame.title = `${card.dataset.title} demo video`;
+        dialogVideoLink.href = video;
+      } else {
+        dialogVideoFrame.removeAttribute('src');
+      }
+    }
     if (dialogLink.href.startsWith('https://')) {
       dialogLink.target = '_blank';
       dialogLink.rel = 'noopener noreferrer';

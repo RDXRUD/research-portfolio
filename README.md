@@ -12,6 +12,8 @@ I'm an M.Sc. Data Science student at FAU Erlangen-Nürnberg. This portfolio brin
 
 I use project visuals to make the work easier to explore: aircraft and fire imagery, experiment plots, an assistant flow, a website screenshot, and system sketches I created for other projects. More details are in [PROJECTS.md](PROJECTS.md).
 
+Selected project quick views include video previews from my shared Drive folder, with links to open the original clips. I also link the certificates that support featured achievements and roles.
+
 ## Preview
 
 From the repository root:
