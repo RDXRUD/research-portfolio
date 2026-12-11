@@ -89,6 +89,11 @@ img{max-width:100%;height:auto}
 @media(max-width:680px){.library-hero{padding-block:62px 55px}.library-hero h1{font-size:clamp(3.75rem,14vw,6rem)}.library-section{padding-block:36px 70px}.library-grid{grid-template-columns:1fr}.library-toolbar{align-items:stretch}.filter-group{overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}.filter-button{flex:none}.project-search,.project-search input{width:100%}.library-end{padding-block:66px}.library-art{aspect-ratio:1.65}}
 @media(prefers-reduced-motion:reduce){.reveal-ready{opacity:1;transform:none}.library-card:hover{transform:none}.library-card:hover .library-art img{transform:none}}
 /* Single-page project details */
+.reel-feature{margin-top:78px;padding:38px;background:#171b19;color:#f6f6ee;border-radius:22px;scroll-margin-top:105px}
+.reel-feature .section-kicker{color:#b9d99b}.reel-feature-heading{max-width:850px}.reel-feature h3{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.05;margin:13px 0 19px}.reel-feature-lead{font-size:clamp(1rem,1.7vw,1.25rem);line-height:1.55;color:#e9eee7}
+.reel-feature-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.6fr);gap:30px;align-items:center;margin-top:32px}.reel-demo{margin:0}.reel-demo video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#050505;border-radius:12px}.reel-demo figcaption,.reel-credit{font-size:.75rem;line-height:1.5;color:#bfc9bc}.reel-demo figcaption{margin-top:10px}.reel-feature-copy p{line-height:1.65;color:#e0e5dc}.reel-feature-copy p+p{margin-top:18px}.reel-feature-copy .arrow-link{display:inline-block;margin-top:24px;color:#d2f1ae}.reel-credit{margin:22px 0 0}
+@media(max-width:800px){.reel-feature-grid{grid-template-columns:1fr}.reel-feature-copy{max-width:680px}}
+@media(max-width:680px){.reel-feature{padding:25px 19px;margin-top:54px}.reel-feature-grid{gap:19px;margin-top:24px}.reel-feature-copy .arrow-link{margin-top:15px}}
 .featured-notes{border-top:1px solid var(--line);margin-top:64px}
 .inline-case{border-bottom:1px solid var(--line);scroll-margin-top:110px}
 .inline-case summary{list-style:none;cursor:pointer;padding:23px 0;display:flex;justify-content:space-between;align-items:center;gap:20px;font-weight:600;font-size:1.1rem}

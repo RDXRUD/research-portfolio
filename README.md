@@ -6,13 +6,13 @@ I'm an M.Sc. Data Science student at FAU Erlangen-Nürnberg. This portfolio brin
 
 ## Explore
 
-- [Single-page portfolio](index.html): my background, education, SmartStream work, research interests, three featured project quick views, and 11 more projects in a filterable library.
+- [Single-page portfolio](index.html): my background, education, SmartStream work, research interests, Reel Studio working prototype, three featured project quick views, and 11 more projects in a filterable library.
 - [Project notes](PROJECTS.md): implementation details and links to source repositories.
 - [Resume](resume/main/Rudraksh_Agarwal_Resume.pdf): one-page PDF download. The editable HTML source is in the same folder.
 
 I use project visuals to make the work easier to explore: aircraft and fire imagery, experiment plots, an assistant flow, a website screenshot, and system sketches I created for other projects. More details are in [PROJECTS.md](PROJECTS.md).
 
-Selected project quick views include video previews from my shared Drive folder, with links to open the original clips. I also link the certificates that support featured achievements and roles.
+Selected project quick views include video previews from my shared Drive folder, with links to open the original clips. The Reel Studio feature uses a short walkthrough and a separate live editor recording from my local prototype. I also link the certificates that support featured achievements and roles.
 
 ## Preview
 

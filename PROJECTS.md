@@ -4,6 +4,7 @@ This guide links the projects featured on my [portfolio](index.html). I enjoy wo
 
 | Project | What I explored | Project link |
 | --- | --- | --- |
+| Reel Studio (working prototype) | An agent-driven video editor where Claude uses MCP tools for transcript cuts, captions, motion, audio, and export while I can follow edits in a live web editor. | [Portfolio demo](index.html#reel-studio), [walkthrough](assets/reel-studio/walkthrough.mp4), [live editor recording](assets/reel-studio/editor-live-preview.mp4) |
 | Autonomous landing-zone detection | Candidate landing-region perception from onboard imagery, alongside avionics and flight-data acquisition work with Assailing Falcons. | [Quick view](index.html#landing-detail), [flight-data dashboard](https://drive.google.com/file/d/1tq5xcYS4bi985NWaLCLkUQgcLfjP03mZ/view), [team flight test](https://drive.google.com/file/d/1fO2aMrylBXdmlZACMo5f4ijRpm9lH0b8/view) |
 | Forest fire detection | YOLO detection, CNN classification, model comparisons, and experiment tracking for fire imagery. | [Repository](https://github.com/RDXRUD/Forest-Fire-Detection), [presentation](https://drive.google.com/file/d/1Bz5OA0Z6cNjEi9r0-4VqSwFGkZEoLZPb/view) |
 | Structural crack detection | Fine-tuning and comparing image models for structural damage detection in my B.Tech thesis. | [Repository](https://github.com/RDXRUD/SHM-Crack-Detection) |
