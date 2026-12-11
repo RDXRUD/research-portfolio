@@ -17,20 +17,46 @@ updateProgress();
 window.addEventListener('scroll', updateProgress, { passive: true });
 window.addEventListener('resize', updateProgress);
 
-const openCaseFromHash = () => {
-  const id = window.location.hash.slice(1);
-  if (!['landing-detail', 'fire-detail', 'rag-detail'].includes(id)) return;
-  const section = document.getElementById(id);
-  if (section) section.open = true;
+const dialog = document.getElementById('project-dialog');
+const dialogTitle = dialog?.querySelector('#dialog-title');
+const dialogNotes = dialog?.querySelector('#dialog-notes');
+const dialogDetail = dialog?.querySelector('#dialog-detail');
+const dialogStack = dialog?.querySelector('#dialog-stack');
+const dialogLink = dialog?.querySelector('#dialog-link');
+const featuredNotes = document.querySelector('.featured-notes');
+const featuredCases = new Map(Array.from(featuredNotes?.querySelectorAll('.inline-case') || [], section => [section.id, section]));
+
+const openFeaturedCase = id => {
+  const section = featuredCases.get(id);
+  if (!section) return;
+  const article = section.querySelector('.case-article').cloneNode(true);
+  article.querySelectorAll('[id]').forEach(item => item.removeAttribute('id'));
+  dialogTitle.textContent = section.querySelector('summary span').textContent;
+  dialogNotes.replaceChildren(article);
+  dialogNotes.hidden = false;
+  dialogDetail.hidden = true;
+  dialogStack.hidden = true;
+  dialogLink.hidden = true;
+  dialog.classList.add('case-dialog');
+  if (dialog.open) dialog.close();
+  dialog.showModal();
 };
-window.addEventListener('hashchange', openCaseFromHash);
-document.querySelectorAll('a[href="#landing-detail"], a[href="#fire-detail"], a[href="#rag-detail"]').forEach(link => {
-  link.addEventListener('click', () => {
-    const section = document.querySelector(link.getAttribute('href'));
-    if (section) section.open = true;
+
+document.querySelectorAll('.project-card a[href^="#"]').forEach(link => {
+  link.addEventListener('click', event => {
+    const id = link.getAttribute('href').slice(1);
+    if (!featuredCases.has(id)) return;
+    event.preventDefault();
+    openFeaturedCase(id);
   });
 });
+if (featuredNotes && dialog) featuredNotes.hidden = true;
+const openCaseFromHash = () => openFeaturedCase(window.location.hash.slice(1));
+window.addEventListener('hashchange', openCaseFromHash);
 openCaseFromHash();
+
+dialog?.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+dialog?.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const revealItems = document.querySelectorAll('.project-card, .timeline-row, .research-topics article, .library-card');
@@ -78,26 +104,29 @@ if (cards.length) {
   search.addEventListener('input', updateLibrary);
   updateLibrary();
 
-  const dialog = document.getElementById('project-dialog');
-  const close = dialog.querySelector('.dialog-close');
   cards.forEach(card => card.querySelector('.quick-view').addEventListener('click', () => {
-    dialog.querySelector('#dialog-title').textContent = card.dataset.title;
-    dialog.querySelector('#dialog-detail').textContent = card.dataset.detail;
-    dialog.querySelector('#dialog-stack').textContent = card.dataset.stack;
-    const link = dialog.querySelector('#dialog-link');
-    link.textContent = card.dataset.linkLabel;
-    link.href = card.dataset.link;
-    if (link.href.startsWith('https://')) {
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
+    dialog.classList.remove('case-dialog');
+    dialogTitle.textContent = card.dataset.title;
+    if (dialogNotes) {
+      dialogNotes.hidden = true;
+      dialogNotes.replaceChildren();
+    }
+    dialogDetail.hidden = false;
+    dialogDetail.textContent = card.dataset.detail;
+    dialogStack.hidden = false;
+    dialogStack.textContent = card.dataset.stack;
+    dialogLink.hidden = false;
+    dialogLink.textContent = card.dataset.linkLabel;
+    dialogLink.href = card.dataset.link;
+    if (dialogLink.href.startsWith('https://')) {
+      dialogLink.target = '_blank';
+      dialogLink.rel = 'noopener noreferrer';
     } else {
-      link.removeAttribute('target');
-      link.removeAttribute('rel');
+      dialogLink.removeAttribute('target');
+      dialogLink.removeAttribute('rel');
     }
     dialog.showModal();
   }));
-  close.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
 }
 
 const interactiveCards = document.querySelectorAll('.project-card, .library-card, .smartstream-project');
@@ -149,13 +178,6 @@ document.querySelectorAll('.system-flow').forEach(flow => {
         activate();
       }
     });
-  });
-});
-
-document.querySelectorAll('.project-card a[href^="#"]').forEach(link => {
-  link.addEventListener('click', () => {
-    const details = document.querySelector(link.getAttribute('href'));
-    if (details instanceof HTMLDetailsElement) details.open = true;
   });
 });
 
