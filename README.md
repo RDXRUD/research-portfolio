@@ -1,16 +1,16 @@
 # Rudraksh Agarwal — research portfolio
 
-A static portfolio for an M.Sc. Data Science student at FAU Erlangen-Nürnberg. It presents computer vision, autonomous-systems, embedded, AI, and software projects with explicit evidence limits. The site is built with HTML, CSS, and small vanilla JavaScript; no framework or backend is required.
+I'm an M.Sc. Data Science student at FAU Erlangen-Nürnberg. This portfolio brings together my work in computer vision, autonomous systems, embedded technology, AI, and software development. I built the site with HTML, CSS, and vanilla JavaScript.
 
 **Live site:** https://rdxrud.github.io/research-portfolio/
 
 ## Explore
 
-- [Single-page portfolio](index.html): profile, education, grouped SmartStream workstreams with architecture sketches, research interests, three expandable technical cases, and 11 more projects in a filterable library.
-- [Project evidence guide](PROJECTS.md): implementation notes, source repositories, and claims that need further verification.
+- [Single-page portfolio](index.html): my background, education, SmartStream work, research interests, three featured project quick views, and 11 more projects in a filterable library.
+- [Project notes](PROJECTS.md): implementation details and links to source repositories.
 - [Research resume](resume/research/Rudraksh_Agarwal_Research_Resume.pdf): PDF download. The editable HTML and DOCX sources are in the same folder in the working checkout.
 
-Project visuals use source material where suitable: an aircraft photo, forest-fire image, crack-detection chart, Raspberry Pi assistant flow, route-optimization plot, and a screenshot rendered from the Balaji Surgicals website source. Projects without a suitable source image use distinct diagrams based on inspected code. Asset details are in [PROJECTS.md](PROJECTS.md).
+I use project visuals to make the work easier to explore: aircraft and fire imagery, experiment plots, an assistant flow, a website screenshot, and system sketches I created for other projects. More details are in [PROJECTS.md](PROJECTS.md).
 
 ## Preview
 
@@ -46,6 +46,6 @@ wkhtmltopdf --page-size A4 --margin-top 15mm --margin-bottom 15mm --margin-left 
 
 To regenerate the DOCX on macOS: `textutil -convert docx -output resume/research/Rudraksh_Agarwal_Research_Resume.docx resume/research/Rudraksh_Agarwal_Research_Resume.html`.
 
-## Accuracy
+## Project approach
 
-The portfolio does not claim prior surgical-robotics work. Reported 92.6% landing accuracy, 0.864 fire-detection mAP, 98.8% classification accuracy, and >90% grounded-answer accuracy were not independently reconciled to a public model, dataset split, and evaluation script, so they are not displayed as verified results. See [PROJECTS.md](PROJECTS.md) for repository-level evidence.
+I describe what I built, how I approached each project, and where I want to take the work next. The featured project quick views include technical details and links to related material.
