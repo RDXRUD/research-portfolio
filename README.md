@@ -8,7 +8,7 @@ I'm an M.Sc. Data Science student at FAU Erlangen-Nürnberg. This portfolio brin
 
 - [Single-page portfolio](index.html): my background, education, SmartStream work, research interests, three featured project quick views, and 11 more projects in a filterable library.
 - [Project notes](PROJECTS.md): implementation details and links to source repositories.
-- [Research resume](resume/research/Rudraksh_Agarwal_Research_Resume.pdf): PDF download. The editable HTML and DOCX sources are in the same folder in the working checkout.
+- [Resume](resume/research/Rudraksh_Agarwal_Research_Resume.pdf): PDF download. The editable HTML and DOCX sources are in the same folder in the working checkout.
 
 I use project visuals to make the work easier to explore: aircraft and fire imagery, experiment plots, an assistant flow, a website screenshot, and system sketches I created for other projects. More details are in [PROJECTS.md](PROJECTS.md).
 
