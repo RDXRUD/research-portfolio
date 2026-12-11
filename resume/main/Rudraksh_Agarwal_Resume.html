@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rudraksh Agarwal — Resume</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #111; font-family: Georgia, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.2; }
+    main { display: block; padding: 9mm 10mm 8mm; }
+    a { color: inherit; text-decoration: none; border-bottom: .35pt solid #777; }
+    header { text-align: center; border-bottom: 1.4pt solid #111; padding-bottom: 5pt; }
+    h1 { margin: 0 0 4pt; font-size: 25pt; letter-spacing: .19em; line-height: 1; }
+    .contact { margin: 2pt 0; font-size: 10pt; }
+    .contact span { margin: 0 6pt; }
+    h2 { margin: 11pt 0 4pt; border-top: 1.4pt solid #111; padding-top: 5pt; font-size: 15.5pt; line-height: 1; text-transform: uppercase; }
+    header + section h2 { border-top: 0; padding-top: 0; margin-top: 7pt; }
+    .entry { margin: 0 0 6pt; }
+    .entry-head { display: table; width: 100%; margin-bottom: 2pt; }
+    .entry-head strong, .entry-head em { display: table-cell; vertical-align: top; }
+    .entry-head em { text-align: right; font-size: 9.7pt; white-space: nowrap; font-weight: bold; color: #555; }
+    .entry-head strong { font-size: 11.3pt; }
+    ul { margin: 2pt 0 0 0; padding-left: 16pt; }
+    li { padding-left: 1pt; margin: 0 0 2pt; }
+    p { margin: 0 0 3pt; }
+    .project { margin-bottom: 6pt; }
+    .project .entry-head { margin-bottom: 0; }
+    .project p { line-height: 1.17; }
+    .split { display: table; width: 100%; }
+    .split > div { display: table-cell; width: 50%; vertical-align: top; }
+    .split > div + div { padding-left: 12pt; }
+    .split h2 { margin-top: 9pt; }
+    .small-list { margin: 0; padding-left: 12pt; }
+    .participation { display: table; width: 100%; margin: 2pt 0; }
+    .participation span { display: table-cell; }
+    .participation em { display: table-cell; text-align: right; font-size: 9.7pt; font-weight: bold; color: #555; white-space: nowrap; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>RUDRAKSH AGARWAL</h1>
+    <p class="contact">Erlangen, Germany <span>|</span> <a href="tel:+919719439666">+91 9719439666</a> <span>|</span> <a href="mailto:rudrakshagarwal03@gmail.com">rudrakshagarwal03@gmail.com</a></p>
+    <p class="contact"><a href="https://www.linkedin.com/in/rudraksh-agarwal-a0a353189/">LinkedIn</a> <span>|</span> <a href="https://github.com/RDXRUD">GitHub</a> <span>|</span> <a href="https://rdxrud.github.io/research-portfolio/">Portfolio</a></p>
+  </header>
+
+  <section>
+    <h2>Professional Experience</h2>
+    <div class="entry">
+      <div class="entry-head"><strong>SMARTSTREAM TECHNOLOGIES | Junior Software Engineer</strong><em>Mumbai, IN | Jul 2025 – Feb 2026</em></div>
+      <ul>
+        <li>Built an agentic financial assistant with LLM reasoning and MCP tools for ISIN, LEI, and DPE-status lookups.</li>
+        <li>Deployed MCP and LLM services with Keycloak authentication and role-based access control.</li>
+        <li>Worked with AWS Bedrock models on structured extraction, document analysis, and retrieval-augmented workflows.</li>
+        <li>Adapted LLMs with LoRA and QLoRA, compared model outputs, and developed LLM-as-a-judge evaluation.</li>
+        <li>Built a Neo4j financial knowledge graph, model-generated Cypher querying, reranking, and a RAG chatbot.</li>
+        <li>Designed an Airflow-scheduled agent workflow for planning, timed execution, and task handoff.</li>
+        <li>Created a Python wrapper over the Amazon Q CLI for evaluation, deployment, and monitoring workflows.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>PRUDENTIA GROUP | Software Engineering Intern</strong><em>Noida, IN | Sep – Nov 2023</em></div>
+      <ul>
+        <li>Developed a resource-management application with Angular, .NET, Entity Framework, and PostgreSQL.</li>
+        <li>Integrated REST APIs and JWT-based access control, with a cross-tab view for employee allocation analysis.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><strong>ASSAILING FALCONS | Avionics; Avionics Head (2024–25)</strong><em>Vellore, IN | 2022 – 2025</em></div>
+      <ul>
+        <li>Worked on a Flask-based flight-data acquisition system connecting STM32 and Raspberry Pi hardware to sensors over I²C.</li>
+        <li>Explored a Raspberry Pi landing-zone perception prototype using CNN and U-Net segmentation approaches.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project"><div class="entry-head"><strong><a href="https://github.com/RDXRUD/RAG-HEALTH">RAG-HEALTH: Document-Grounded Healthcare Q&amp;A</a></strong><em>FastAPI · ChromaDB · LLMs</em></div><p>Built PDF ingestion, MiniLM embeddings, vector retrieval, answer generation, n8n orchestration, and a browser chat interface. Connected retrieved passages to answers and source material.</p></div>
+    <div class="project"><div class="entry-head"><strong><a href="https://github.com/RDXRUD/Forest-Fire-Detection">Forest Fire Detection and Classification</a></strong><em>YOLO · CNNs · PyTorch</em></div><p>Compared object-detection and image-classification approaches using YOLO and CNN experiments. Tracked training histories, model outputs, and plots across approaches.</p></div>
+    <div class="project"><div class="entry-head"><strong><a href="https://github.com/RDXRUD/Data-Analyser">Data Analyser</a></strong><em>Streamlit · Python · CSV</em></div><p>Built a Streamlit prototype for CSV analysis, LLM-generated charts and summaries, and natural-language questions about uploaded data.</p></div>
+    <div class="project"><div class="entry-head"><strong><a href="https://github.com/RDXRUD/ResumeRover">ResumeRover</a></strong><em>FastAPI · PDF parsing</em></div><p>Developed a PDF-upload and question-answering workflow with resume parsing and text-to-speech output.</p></div>
+    <div class="project"><div class="entry-head"><strong><a href="https://github.com/RDXRUD/Pi_LLM">Raspberry Pi Voice Assistant</a></strong><em>Ollama · GPIO · Speech</em></div><p>Combined speech recognition, a local model, spoken responses, and LED/servo control on Raspberry Pi to connect voice interaction with hardware.</p></div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry-head"><strong>Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)</strong><em>Apr 2026 – Present</em></div>
+    <p>M.Sc. Data Science · Erlangen, Germany</p>
+    <div class="entry-head"><strong>Vellore Institute of Technology (VIT)</strong><em>Sep 2021 – Jul 2025</em></div>
+    <p>B.Tech Computer Science and Engineering (IoT) · CGPA 9.01/10</p>
+  </section>
+
+  <div class="split">
+    <div><h2>Skills</h2><ul class="small-list"><li>Python, C++, SQL, JavaScript, Angular, .NET</li><li>PyTorch, TensorFlow, YOLO, LoRA/QLoRA</li><li>FastAPI, Flask, PostgreSQL, Neo4j, MCP</li><li>Raspberry Pi, STM32, I²C, AWS Bedrock</li></ul></div>
+    <div><h2>Organizations</h2><ul class="small-list"><li>Assailing Falcons — Avionics Head (2024–25)</li><li>International Society of Automation (ISA)</li></ul></div>
+  </div>
+
+  <section>
+    <h2>Participation and Recognition</h2>
+    <div class="participation"><span><a href="https://drive.google.com/file/d/1lb0eTUL5m0e2H5_3vQk_-IRZAPXYjpMb/view">ARM Inventors Challenge</a></span><em>2024</em></div>
+    <div class="participation"><span><a href="https://drive.google.com/file/d/1pUrgv0xOrPIaZN3EEnAQJRaOTjj1IPd4/view">Amazon ML Summer School</a></span><em>2024</em></div>
+    <div class="participation"><span><a href="https://www.saeaerodesign.com/content/2023_East_Overall_Advanced.pdf">SAE Aero Design East — 3rd, Advanced Class Design Report (team)</a></span><em>2023</em></div>
+    <div class="participation"><span>BITS Pilani APOGEE — Assailing Falcons Best Exhibition (team)</span><em>2023</em></div>
+    <div class="participation"><span>International Machine Tools Expo ACMEE</span><em>2023</em></div>
+    <div class="participation"><span>Indian Automation Games</span><em>2022</em></div>
+  </section>
+</main>
+</body>
+</html>
